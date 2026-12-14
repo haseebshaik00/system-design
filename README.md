@@ -4,7 +4,7 @@
 
 ## [I] CPP OOPS
 
-[Guide](OOPS/1-oops-guide.md) | [Code](OOPS/2-oops-codebook.cpp) | [Practice](./1-OOPS/3-oops-practice.cpp)
+[**Guide**](./1-OOPS/1-oops-guide.md) | [**Codebook**](./1-OOPS/2-oops-codebook.cpp) | [Practice](./1-OOPS/3-oops-practice.cpp)
 
 ## [II] LLD (Low-Level Design) Basics
 
