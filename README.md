@@ -1,20 +1,16 @@
 # System Design
 
-**Rundown of all System Design Concepts!**
+> Rundown of all System Design Concepts: [**JP'25 System Design**](https://docs.google.com/document/d/1ZjTLt6h9kvXwfFZaUnJOGhsSgwEkXS2lBqRiGFbD-TA/edit?usp=sharing)
 
-> [**JP'25 System Design**](https://docs.google.com/document/d/1ZjTLt6h9kvXwfFZaUnJOGhsSgwEkXS2lBqRiGFbD-TA/edit?usp=sharing)
+## [I] CPP OOPS
 
-## CPP OOPS
+[Guide](OOPS/1-oops-guide.md) | [Code](OOPS/2-oops-codebook.cpp) | [Practice](./1-OOPS/3-oops-practice.cpp)
 
-- **Official:** [Notes](OOPS/1-oops-cheatsheet.md) | [Code](OOPS/2-oops.cpp)
-- **Personal:** [Notes](OOPS/3-oops-cheatsheet-practice.md) | [Code](OOPS/4-oops-practice.cpp)
+## [II] LLD (Low-Level Design) Basics
 
-## LLD (Low-Level Design) Basics
+1) What is Low-Level Design (LLD)? [LLD Defn](https://algomaster.io/learn/lld/what-is-lld)
 
-### [1] What is Low-Level Design (LLD)?
-- [What is LLD?](https://algomaster.io/learn/lld/what-is-lld)
-
-### [2] What do interviewers look for during LLD interviews?
+2) What do interviewers look for during LLD interviews?
 
 - **Object-Oriented Programming (OOPS)**
 - **Design Principles**
@@ -23,7 +19,8 @@
 - **Clean Coding**
 - **Communication and discussing tradeoffs**
 
-### [3] Quality Factors of Clean Code!
+3) Quality Factors of Clean Code
+
 | Factor                    | Meaning in Clean Code / LLD                                                                                                                            |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Maintainability**       | Code should be easy to read, debug, modify, and fix without breaking unrelated parts.                                                                  |
@@ -39,6 +36,4 @@
 | **Simplicity**            | Avoid over-engineering. Use patterns only when they naturally solve the problem.                                                                       |
 | **Collaborability**       | Code structure should be clear enough that multiple developers can work on different parts without confusion.                                          |
 
-###
-
-## SOLID Principles
+4) SOLID Principles
